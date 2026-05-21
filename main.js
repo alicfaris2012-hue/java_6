@@ -70,6 +70,7 @@ button.onclick = function() {
 // var regex = /o{3,5}/g;
 // document.getElementById("result16").innerHTML = text.match(regex);
 
+
 // var text = "bestfriend, boyfriend, girlfriend";
 // var regex = /end$/g;
 // document.getElementById("result17").innerHTML = text.match(regex);
